@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gian Karl Minglana | Digital Portfolio</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+      padding: 3rem 1.5rem;
+      text-align: center;
+    }
+    header h1 { font-size: 2.2rem; margin-bottom: 0.5rem; }
+    header p { color: var(--muted); max-width: 640px; margin: 0 auto 1.25rem; }
+    nav { display: flex; justify-content: center; gap: 1.25rem; flex-wrap: wrap; }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    nav a:hover { text-decoration: underline; }
+    main { max-width: 920px; margin: 2.5rem auto; padding: 0 1.5rem; }
+    section { margin-bottom: 2.75rem; }
+    h2 {
+      font-size: 1.35rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.25rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+    }
+    .card h3 { font-size: 1.05rem; margin-bottom: 0.4rem; }
+    .card p, .card li { color: var(--muted); font-size: 0.95rem; }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.45rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+    .tag {
+      background: #21262d;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.25rem 0.75rem;
+      font-size: 0.85rem;
+      color: var(--text);
+    }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Gian Karl Minglana</h1>
+    <p>
+      BS Information Technology student at New Era University. I enjoy working with
+      programming, web development, databases, and tools that make solving problems easier.
+    </p>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skillsets</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Personal Digital Portfolio</h3>
+          <p>Responsive portfolio website built with HTML and CSS and hosted via GitHub Pages.</p>
+          <p style="margin-top:0.75rem;"><a href="https://github.com/GinKrl/GinKrl.github.io" target="_blank">View Repository &rarr;</a></p>
+        </div>
+        <div class="card">
+          <h3>Academic &amp; Lab Repositories</h3>
+          <p>Collection of coursework exercises covering Java programming, web development, and database systems.</p>
+          <p style="margin-top:0.75rem;"><a href="https://github.com/GinKrl?tab=repositories" target="_blank">Browse All Repositories &rarr;</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skillsets</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Programming Languages</h3>
+          <div class="tags">
+            <span class="tag">Java</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Databases</h3>
+          <div class="tags">
+            <span class="tag">IBM DB2 Cloud</span>
+            <span class="tag">SQL</span>
+            <span class="tag">NoSQL</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Tools &amp; IDEs</h3>
+          <div class="tags">
+            <span class="tag">Visual Studio Code</span>
+            <span class="tag">IntelliJ IDEA</span>
+            <span class="tag">PyCharm</span>
+            <span class="tag">Eclipse IDE</span>
+            <span class="tag">Lucidchart</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <h2>Certifications</h2>
+      <div class="card">
+        <ul>
+          <li>Oracle Cloud Infrastructure 2025 Certified Foundations Associate</li>
+          <li>Oracle Data Platform 2025 Certified Foundations Associate</li>
+          <li>Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate</li>
+          <li>Introduction to Cybersecurity — Cisco</li>
+          <li>Introduction to Data Science — Cisco</li>
+          <li>NoSQL and DBaaS 101</li>
+          <li>SQL and Relational Databases 101</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="seminars">
+      <h2>Seminars &amp; Workshops</h2>
+      <div class="card">
+        <ul>
+          <li>Guide to Fullstack Development - From Zero to Hero — New Era University (2025)</li>
+          <li>Challenges and Realities after Graduation — New Era University (2025)</li>
+          <li>The Art of Effective Communication: Becoming a Leader of People Trust — New Era University (2025)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="card">
+        <h3>Bachelor of Science in Information Technology</h3>
+        <p>New Era University &bull; Quezon City, Philippines &bull; 2024–Present</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Let's Connect</h2>
+      <div class="card">
+        <p>Email: <a href="mailto:ginkrlming@gmail.com">ginkrlming@gmail.com</a></p>
+        <p>GitHub: <a href="https://github.com/GinKrl" target="_blank">github.com/GinKrl</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Gian Karl Minglana. Hosted on GitHub Pages.
+  </footer>
+</body>
+</html>
